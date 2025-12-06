@@ -1,0 +1,316 @@
+{
+  "batiments": [
+    {
+      "id": 1,
+      "type": "Maison",
+      "emplacement": "123 Rue des Fleurs, Casablanca",
+      "etat": "Bon",
+      "dateAchat": "2020-05-15",
+      "valeurAchat": 2500000,
+      "valeurActuelle": 2800000,
+      "dateDerniereMaintenance": "2023-06-10",
+      "remarques": "Réparations mineures prévues en 2024"
+    },
+    {
+      "id": 2,
+      "type": "Villa",
+      "emplacement": "Quartier résidentiel, Cannes",
+      "etat": "Excellent",
+      "dateAchat": "2021-06-22",
+      "valeurAchat": 1250000,
+      "valeurActuelle": 1300000,
+      "dateDerniereMaintenance": "2024-02-15",
+      "remarques": "Système de sécurité à renforcer"
+    },
+    {
+      "id": 3,
+      "type": "Maison mitoyenne",
+      "emplacement": "Rue des Lilas, Nantes",
+      "etat": "Moyen",
+      "dateAchat": "2015-10-05",
+      "valeurAchat": 180000,
+      "valeurActuelle": 195000,
+      "dateDerniereMaintenance": "2023-11-01",
+      "remarques": "Isolation à améliorer"
+    },
+    {
+      "id": 4,
+      "type": "Pavillon",
+      "emplacement": "Zone périurbaine, Toulouse",
+      "etat": "Bon",
+      "dateAchat": "2018-08-15",
+      "valeurAchat": 270000,
+      "valeurActuelle": 290000,
+      "dateDerniereMaintenance": "2023-12-20",
+      "remarques": "À vérifier pour humidité dans le sous-sol"
+    },
+    {
+      "id": 5,
+      "type": "Appartement",
+      "emplacement": "Centre-ville, Marseille",
+      "etat": "Très bon",
+      "dateAchat": "2020-01-10",
+      "valeurAchat": 220000,
+      "valeurActuelle": 235000,
+      "dateDerniereMaintenance": "2024-01-05",
+      "remarques": "Travaux d’embellissement réalisés en 2023"
+    },
+    {
+      "id": 6,
+      "type": "Duplex",
+      "emplacement": "123 Rue de la Paix, Paris",
+      "etat": "Bon",
+      "dateAchat": "2019-07-10",
+      "valeurAchat": 450000,
+      "valeurActuelle": 480000,
+      "dateDerniereMaintenance": "2023-10-15",
+      "remarques": "Besoin de rafraîchissement peinture"
+    }
+  ],
+  "terrains": [
+    {
+      "id": 1,
+      "typeTerrain": "résidentiel",
+      "usageActuel": "construit",
+      "dateAcquisition": "2020-05-15",
+      "valeurAcquisition": 1500000,
+      "valeurActuelle": 1800000
+    },
+    {
+      "id": 2,
+      "typeTerrain": "commercial",
+      "usageActuel": "construit",
+      "dateAcquisition": "2021-07-01",
+      "valeurAcquisition": 2500000,
+      "valeurActuelle": 3000000
+    },
+    {
+      "id": 3,
+      "typeTerrain": "terrain nu",
+      "usageActuel": "non construit",
+      "dateAcquisition": "2019-03-10",
+      "valeurAcquisition": 500000,
+      "valeurActuelle": 600000
+    }
+  ],
+  "voitures": [
+    {
+      "id": 1,
+      "marque": "Toyota",
+      "modele": "Corolla",
+      "etat": "Bon",
+      "dateAchat": "2021-05-12",
+      "valeurAchat": 150000,
+      "valeurActuelle": 120000
+    },
+    {
+      "id": 2,
+      "marque": "Mercedes",
+      "modele": "Actros",
+      "etat": "Moyen",
+      "dateAchat": "2019-11-30",
+      "valeurAchat": 350000,
+      "valeurActuelle": 280000
+    },
+    {
+      "id": 3,
+      "marque": "Yamaha",
+      "modele": "MT-07",
+      "etat": "Bon",
+      "dateAchat": "2022-03-15",
+      "valeurAchat": 70000,
+      "valeurActuelle": 65000
+    },
+    {
+      "id": 4,
+      "marque": "Renault",
+      "modele": "Clio",
+      "etat": "Endommagé",
+      "dateAchat": "2018-07-20",
+      "valeurAchat": 90000,
+      "valeurActuelle": 30000
+    },
+    {
+      "id": 5,
+      "marque": "Ford",
+      "modele": "Focus",
+      "etat": "Bon",
+      "dateAchat": "2020-09-10",
+      "valeurAchat": 130000,
+      "valeurActuelle": 110000
+    },
+    {
+      "id": 6,
+      "marque": "Honda",
+      "modele": "Civic",
+      "etat": "Moyen",
+      "dateAchat": "2017-12-05",
+      "valeurAchat": 140000,
+      "valeurActuelle": 70000
+    }
+  ],
+  "projetEntreprise": [
+    {
+      "id": 1,
+      "nom": "Startup Tech",
+      "type": "Entreprise",
+      "investissement": 500000,
+      "dateDebut": "2023-01-15",
+      "statut": "En cours"
+    }
+  ],
+  "projetAgricole": [
+    {
+      "id": 1,
+      "nom": "Ferme Bio",
+      "investissement": 300000,
+      "dateDebut": "2022-06-10",
+      "statut": "Actif"
+    },
+    {
+      "id": 2,
+      "nom": "Exploitation de Céréales",
+      "investissement": 450000,
+      "dateDebut": "2021-03-20",
+      "statut": "Actif"
+    },
+    {
+      "id": 3,
+      "nom": "Plantation d'Oliviers",
+      "investissement": 600000,
+      "dateDebut": "2020-09-15",
+      "statut": "En pause"
+    },
+    {
+      "id": 4,
+      "nom": "Élevage de Poulets",
+      "investissement": 250000,
+      "dateDebut": "2023-01-10",
+      "statut": "Actif"
+    },
+    {
+      "id": 5,
+      "nom": "Culture de Tomates",
+      "investissement": 180000,
+      "dateDebut": "2022-07-05",
+      "statut": "Terminé"
+    },
+    {
+      "id": 6,
+      "nom": "Ferme Apicole",
+      "investissement": 320000,
+      "dateDebut": "2023-04-01",
+      "statut": "Actif"
+    }
+  ],
+  "actions": [
+    {
+      "id": 1,
+      "entreprise": "Bank of Africa",
+      "symbole": "BOA",
+      "quantite": 100,
+      "prixAchat": 180,
+      "prixActuel": 200,
+      "dateAchat": "2023-03-20"
+    },
+    {
+      "id": 2,
+      "entreprise": "Maroc Telecom",
+      "symbole": "IAM",
+      "quantite": 50,
+      "prixAchat": 120,
+      "prixActuel": 135,
+      "dateAchat": "2023-05-15"
+    }
+  ],
+  "comptesBancaires": [
+    {
+      "id": 1,
+      "banque": "BMCE Bank",
+      "typeCompte": "Courant",
+      "solde": 150000,
+      "devise": "MAD",
+      "historiqueMensuel": [
+        {
+          "mois": "2024-01",
+          "solde": 120000,
+          "date": "2024-01-31"
+        },
+        {
+          "mois": "2024-02",
+          "solde": 135000,
+          "date": "2024-02-29"
+        },
+        {
+          "mois": "2024-03",
+          "solde": 150000,
+          "date": "2024-03-31"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "banque": "Attijariwafa Bank",
+      "typeCompte": "Épargne",
+      "solde": 500000,
+      "devise": "MAD",
+      "historiqueMensuel": [
+        {
+          "mois": "2024-01",
+          "solde": 450000,
+          "date": "2024-01-31"
+        },
+        {
+          "mois": "2024-02",
+          "solde": 475000,
+          "date": "2024-02-29"
+        },
+        {
+          "mois": "2024-03",
+          "solde": 500000,
+          "date": "2024-03-31"
+        }
+      ]
+    }
+  ],
+  "credits": [
+    {
+      "id": 1,
+      "organismePreteur": "Attijariwafa Bank",
+      "typeCredit": "Consommation",
+      "plafondCredit": 30000,
+      "montantUtilise": 25000,
+      "dateOuverture": "2022-11-10",
+      "montantMinimumARembourser": 1000,
+      "statutCredit": "Actif",
+      "garantiesFournies": "Revenus mensuels"
+    },
+    {
+      "id": 5,
+      "organismePreteur": "Société Générale",
+      "typeCredit": "Personnel",
+      "plafondCredit": 40000,
+      "montantUtilise": 10000,
+      "dateOuverture": "2023-05-15",
+      "montantMinimumARembourser": 400,
+      "statutCredit": "Actif",
+      "garantiesFournies": "Hypothèque"
+    }
+  ],
+  "prets": [
+    {
+      "id": 1,
+      "beneficiaire": "Ahmed Alami",
+      "montant": 50000,
+      "montantRestant": 30000,
+      "dateDebut": "2023-06-01",
+      "dateEcheance": "2024-06-01",
+      "tauxInteret": 5.5,
+      "dureeMois": 12,
+      "mensualite": 4500,
+      "dateDernierPaiement": "2023-11-01",
+      "statut": "actif",
+      "notes": "Pas de retard jusqu'à présent"
+    }
+  ]
+}
