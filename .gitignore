@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+vendor/
+
+# Laravel
+project-iamsys-api/.env
+project-iamsys-api/storage/
+project-iamsys-api/bootstrap/cache/
+project-iamsys-api/public/hot
+project-iamsys-api/public/storage
+
+# Next.js
+project-iamsys/.next/
+project-iamsys/out/
+project-iamsys/.env*.local
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Database
+*.sqlite
+*.sqlite-journal
+
+# Build
+dist/
+build/
